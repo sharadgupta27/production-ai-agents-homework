@@ -1,0 +1,11 @@
+Completed Module 1 of Production AI Agents for Generative Media!
+
+I ran Sana 1.6B on Nebius Serverless AI (an Endpoint on a preemptible L40S) and illustrated the children's fable The Thirsty Crow: ten storybook pages (attached).
+It takes 2.7 s to generate one image (median of 10).
+At 1000 images, one costs about $0.0005.
+
+The idea: a storybook needs the same crow on every page, so I kept one fixed description of the crow and the pitcher, one style and one seed, and changed only the scene, to see how far a prompt and a seed keep a character consistent.
+
+My code: <LINK>
+
+@DataTalksClub @Nebius
