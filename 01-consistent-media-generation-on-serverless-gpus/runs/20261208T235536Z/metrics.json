@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": 157.7,
+  "ready_wait_s": 0.27,
+  "load_s": 0.27,
+  "latency_s": [
+    8.5017,
+    3.0927,
+    2.605,
+    2.2996,
+    4.0334,
+    2.3798,
+    3.139,
+    2.6518,
+    2.8022,
+    2.6772
+  ],
+  "billable_s": 192.26,
+  "billing_basis": "projected: startup + load + idle + generation wall time",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+    "character": "a friendly glossy black crow with a grey-black neck, bright round eyes and a curved dark beak",
+    "style": "children's storybook illustration, soft watercolor and colored pencil, warm sunny palette, gentle rounded shapes, simple uncluttered composition, no text",
+    "prompts": [
+      "a friendly glossy black crow with a grey-black neck, bright round eyes and a curved dark beak flies over dry yellow fields and cracked earth under a blazing summer sun, looking tired and thirsty. children's storybook illustration, soft watercolor and colored pencil, warm sunny palette, gentle rounded shapes, simple uncluttered composition, no text",
+      "a friendly glossy black crow with a grey-black neck, bright round eyes and a curved dark beak searches beside a dried-up pond and an empty riverbed, beak open from the heat. children's storybook illustration, soft watercolor and colored pencil, warm sunny palette, gentle rounded shapes, simple uncluttered composition, no text",
+      "a friendly glossy black crow with a grey-black neck, bright round eyes and a curved dark beak spots a tall round terracotta clay pitcher with a narrow neck standing in the shade of a tree in a village garden. children's storybook illustration, soft watercolor and colored pencil, warm sunny palette, gentle rounded shapes, simple uncluttered composition, no text",
+      "a friendly glossy black crow with a grey-black neck, bright round eyes and a curved dark beak perches on the rim of a tall round terracotta clay pitcher with a narrow neck and peers inside at a little water far down at the bottom. children's storybook illustration, soft watercolor and colored pencil, warm sunny palette, gentle rounded shapes, simple uncluttered composition, no text",
+      "a friendly glossy black crow with a grey-black neck, bright round eyes and a curved dark beak pushes its beak into the narrow neck of a tall round terracotta clay pitcher with a narrow neck but cannot reach the water. children's storybook illustration, soft watercolor and colored pencil, warm sunny palette, gentle rounded shapes, simple uncluttered composition, no text",
+      "a friendly glossy black crow with a grey-black neck, bright round eyes and a curved dark beak sits on the ground beside a tall round terracotta clay pitcher with a narrow neck, head tilted, thinking, next to a heap of small pebbles. children's storybook illustration, soft watercolor and colored pencil, warm sunny palette, gentle rounded shapes, simple uncluttered composition, no text",
+      "a friendly glossy black crow with a grey-black neck, bright round eyes and a curved dark beak carries a small round pebble in its beak toward a tall round terracotta clay pitcher with a narrow neck. children's storybook illustration, soft watercolor and colored pencil, warm sunny palette, gentle rounded shapes, simple uncluttered composition, no text",
+      "a friendly glossy black crow with a grey-black neck, bright round eyes and a curved dark beak drops a pebble into a tall round terracotta clay pitcher with a narrow neck, the water inside rising higher with a small splash. children's storybook illustration, soft watercolor and colored pencil, warm sunny palette, gentle rounded shapes, simple uncluttered composition, no text",
+      "a friendly glossy black crow with a grey-black neck, bright round eyes and a curved dark beak drinks happily from the brim of a tall round terracotta clay pitcher with a narrow neck, now full of cool water. children's storybook illustration, soft watercolor and colored pencil, warm sunny palette, gentle rounded shapes, simple uncluttered composition, no text",
+      "a friendly glossy black crow with a grey-black neck, bright round eyes and a curved dark beak flies away refreshed into a clear blue sky over green trees, wings spread wide. children's storybook illustration, soft watercolor and colored pencil, warm sunny palette, gentle rounded shapes, simple uncluttered composition, no text"
+    ],
+    "seed": 7,
+    "size": "1024x1024",
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "L40S",
+    "platform": "gpu-l40s-a",
+    "preset": "1gpu-8vcpu-32gb",
+    "region": "eu-north1",
+    "preemptible": true
+  },
+  "assets": [
+    {
+      "file": "asset-000.png",
+      "bytes": 1861264,
+      "sha256": "8340f3a8ad52651f2777953e8f76b48838bad40caed0077d5fca8e737b679f5b"
+    },
+    {
+      "file": "asset-001.png",
+      "bytes": 1978524,
+      "sha256": "340dc71827cb7e73bf0e8f66e3cc63ddb6324eb9c56f44c1f55b3e649dd64e86"
+    },
+    {
+      "file": "asset-002.png",
+      "bytes": 1894545,
+      "sha256": "9f05907a7a4561d1c2bfe64d7971a6ddb0cd65e372621f72c19bc6827000c32f"
+    },
+    {
+      "file": "asset-003.png",
+      "bytes": 1284884,
+      "sha256": "e820764c5455bbe3d2e99978b60f028684774d0c63a82e6844ebc22d867d4f71"
+    },
+    {
+      "file": "asset-004.png",
+      "bytes": 1643646,
+      "sha256": "1eba7254e203b0473f88e3625834ef6b2859545c4bffae6f82f0ccd6cd29641b"
+    },
+    {
+      "file": "asset-005.png",
+      "bytes": 1531210,
+      "sha256": "2b73a03408f9a8e2e9eb2c920c84c3eb7a074f3cb64b09b3bdb9b6f85f242cf4"
+    },
+    {
+      "file": "asset-006.png",
+      "bytes": 1437032,
+      "sha256": "dbbc77a6c86d16ad96be61afacc7f62e9674a870bed46c711f590200c18b716e"
+    },
+    {
+      "file": "asset-007.png",
+      "bytes": 1426265,
+      "sha256": "8126ffeb462adc7cf34fdfe71e6a00a9d6df3ec69bc01d756c6971c8eeebd7a8"
+    },
+    {
+      "file": "asset-008.png",
+      "bytes": 1449950,
+      "sha256": "1b73d496ce6e89118d1724668c50d2c03f861e6bc665a3c675348cdb2ff109d9"
+    },
+    {
+      "file": "asset-009.png",
+      "bytes": 1911594,
+      "sha256": "7e679c034bc2fd8a9d6d323f6d2379ff4eee1489a8eac13d1b3f7a69646311b8"
+    }
+  ],
+  "status": "completed",
+  "cost": {
+    "usd_per_hour": 0.81,
+    "rate_from": "PRICE_PER_HOUR",
+    "price_date": "2026-12-09",
+    "marginal_compute_usd": 0.0006164325,
+    "fixed_run_usd": 0.035543250000000005,
+    "projected_compute_usd_per_asset": {
+      "1": 0.036159682500000005,
+      "10": 0.0041707575,
+      "100": 0.0009718650000000001,
+      "1000": 0.0006519757500000001
+    },
+    "breakeven_assets": null
+  }
+}

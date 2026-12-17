@@ -18,5 +18,5 @@ serving_dir
 # Local course environments and generated media evidence
 .DEV/
 .venv/
-runs/
-out/
+# runs/
+# out/

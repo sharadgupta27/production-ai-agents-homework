@@ -1,0 +1,9 @@
+{
+  "Q1 idea": "A children's storybook for the fable The Thirsty Crow: ten illustrations, one per page, follow the crow from searching for water in the heat to dropping pebbles into a pitcher until it can drink. I chose it because it is a story every child knows, and a storybook needs the same crow on every page, which is exactly the consistency problem this module is about.",
+  "Q2 model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "Q3 modality": "Image",
+  "Q4 how": "Endpoint",
+  "Q5 GPU": "L40S",
+  "Q6 median generation time per asset, s": 2.74,
+  "Q7 projected cost per asset at N=1000, USD": 0.000652
+}
